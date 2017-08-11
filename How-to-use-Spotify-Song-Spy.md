@@ -4,7 +4,7 @@ Then when you open the .exe file you will be fronted with the following screen.
 
 ![How The Main Screen Looks](http://i.imgur.com/tGAD0xR.png)
 
-On this screen you should enter a number of spaces you would like to be added after the name of the song in the 'spotifySong.txt' file. 
+On this screen you should enter a number of spaces you would like to be added after the name of the song in the *C:/ProgramData/Spotify Song Spy/spotifySong.txt* file. 
 Once you have done this you can click Run to let the app start doing it's job. 
 You may also click the Close button, which will close down the app in case you opened it on accident.
 
