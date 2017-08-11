@@ -1,5 +1,5 @@
 # How to use **Spotify Song Spy**
-In order to use Spotify Song Spy, you must download it from this link ___INSERT LINK___.
+In order to use Spotify Song Spy, you must download it from this [link](https://mega.nz/#!NCRHDaqY!LHZyyMetC51zhcnL0V6F1MHbcWzH1BJpR9-E_p52mlI).
 Then when you open the .exe file you will be fronted with the following screen.
 
 ![How The Main Screen Looks](http://i.imgur.com/tGAD0xR.png)
